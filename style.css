@@ -1,0 +1,639 @@
+   
+   /* This is the css of the website and i started by styling the body*/
+   body {
+      margin: 0;
+      padding: 0;
+      font-family: sans-serif;
+      background-color: rgb(149, 149, 185);
+     
+    }
+    /* This is the header css that store the logo and navigations*/
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: rgb(95, 93, 192);
+      padding: 1rem;
+      
+     
+    }
+   /* navigations that store in the header */
+    .navbar {
+      position: relative;
+    }
+   /* The links of navigation that */
+    .navbar-links {
+      list-style: none;
+      display: flex;
+      gap: 10px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .navbar-links li a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      font-size: 20px;
+      font-style: italic;
+    }
+   /* This is used to change the color of navigations when user hover it*/
+    .navbar-links li a:hover {
+      color: rgb(8, 8, 8);
+      text-decoration: underline;
+      font-size: 22px;
+    }
+   /*This is the image logo css of the portfolio*/
+    .logo img {
+      width: 60px;
+      height: 60px;
+    }
+
+    
+    
+/* This is hamburger menu that shows in mobile that store navigations*/
+.hamburger {
+      display: none;
+      font-size: 30px;
+      background: none;
+      border: none;
+      color: white;
+      cursor: pointer;
+    }
+
+    /*The style of header information to be responcevi in mobile*/
+   @media (max-width: 768px) {
+      header {
+       align-items: flex-start;
+  }
+
+  .hamburger {
+    display: block;
+    background: none;
+    border: none;
+    font-size: 30px;
+    color: #fff;
+    z-index: 20;
+    position: relative;
+  }
+
+  .navbar-links {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(83, 22, 226, 0.95); 
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 100vw; 
+    height: 100vh; 
+    z-index: 15;
+  }
+
+  .navbar-links.active {
+    display: flex;
+  }
+
+  .navbar-links li {
+    margin: 1.5rem 0;
+  }
+
+  .navbar-links li a {
+    color: #fff;
+    font-size: 35px;
+    text-decoration: none;
+  }
+
+}
+
+
+
+/*This is the css of index.html*/
+/*Hero section is the cointainer that store text and image of home page.*/
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 40px;
+    flex-wrap: wrap; /* makes it responsive on small screens */
+}
+
+/* this change the color and the size of text */
+.hero-text {
+    flex: 1;
+    font-size: 1.2em;
+    color: rgb(19, 18, 18);
+}
+
+.hero-text h2 , p{
+    margin-bottom: 15px;
+    font-size: 28px;
+    font-style: italic;
+
+}
+
+.hero-image {
+    flex: 1;
+    text-align: center;
+}
+
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+    width: 350px;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.hero-image img:hover {
+    transform: scale(1.05);
+
+
+  }
+/* this make the home page responsive in every screen of tablet*/
+  @media (max-width: 1024px) {
+    .hero {
+        flex-direction: column; 
+        text-align: center;
+    }
+
+    .hero-text {
+        font-size: 1.1em;
+    }
+
+    .hero-text h2 {
+        font-size: 1.5em;
+    }
+
+    .hero-image img {
+        width: 280px; 
+    }
+}
+/* this make the home page responsive in every smaller on phones */
+@media (max-width: 600px) {
+    .hero {
+        padding: 20px;
+    }
+
+    .hero-text {
+        font-size: 1em;
+    }
+
+    .hero-text h2 {
+        font-size: 1.3em;
+    }
+
+    .hero-image img {
+        width: 220px;
+    }
+}
+
+
+
+
+
+
+
+
+/*tHIS is the css of Abount us*/
+
+.container-i {
+      background-color: #235588;
+      text-align: center;
+      padding: 80px;
+    }
+
+    .welcome {
+      font-size: 25px;
+      color: #ededf0;
+      font-weight: bold;
+      font-style: italic;
+    }
+
+       section.grid-section {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 10rem;
+      align-items: center;
+      max-width: 1200px;
+      margin: 4rem auto;
+      padding: 0 2rem;
+      
+    }
+     
+    section.grid-section img {
+      width: 100%;
+      max-width: 300px;
+      border-radius: 10px;
+    }
+
+    h1.section-title {
+      color: #3232b4;
+      font-size: 25px;
+      margin-bottom: 1rem;
+      font-style: italic;
+    }
+
+    p.section-text {
+      font-size: 18px;
+      line-height: 1.6;
+      color: #0a0a0a;
+      
+    }
+     
+   @media (max-width: 768px) {
+  .grid-section {
+    grid-template-columns: 1fr; 
+    gap: 4rem;
+    text-align: center;
+    padding: 0 1rem;
+  }
+
+  .drone img {
+    width: 90%;
+    height: auto;
+  }
+
+  h1.section-title, .step h3 {
+    font-size: 25px;
+  }
+
+  p.section-text, .step p {
+    font-size: 20px;
+  }
+}
+
+.drone {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+@media (max-width: 34em) {
+    .drone {
+        transform: translateY(2.4rem);
+
+    }
+        .drone:nth-child(2) {
+        grid-row: 1;
+  }
+    .drone:nth-child(6) {
+        grid-row: 5;
+  }
+
+   .drone:nth-child(10) {
+        grid-row: 9;
+  }
+}
+
+.btn button{
+    background-color: blue;
+    
+}
+.btn button a{
+     width: 500px;
+     font-size: 20px;
+     text-decoration: none;
+     color: white;
+     
+     
+}
+.btn button a:hover{
+  color: black;
+}
+
+button:hover{
+      background: white;
+}
+
+
+/* This is the css of gallery*/
+.container-i {
+      background-color: #235588;
+      text-align: center;
+      padding: 80px;
+    }
+
+    .welcome {
+      font-size: 25px;
+      color: #ededf0;
+      font-weight: bold;
+      font-style: italic;
+    }
+.article {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center; 
+    margin: 20px; 
+    text-align: center; 
+}
+
+/*This i the section containes of the images*/
+.article-photo {
+    display: flex;
+    flex-wrap: wrap; /* Allow photo boxes to wrap */
+    justify-content: center; 
+    align-items: center; 
+    grid: 10px;
+}
+
+.photo-box {
+    position: relative;
+    padding: 10px;
+    margin: 10px;
+    border: 5px solid white; 
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    background: black;
+    width: 250px; 
+    height: 330px;
+}
+
+.photo-box img {
+    max-width: 100%;
+    height: auto;
+    border: none; 
+}
+
+.photo-box:hover {
+    transform: scale(1.1);
+}
+.container-im{
+    background-color: #568426;
+    margin-bottom: 0px;
+
+}
+/*This Allow a use to open an image in fullScreening*/
+#fullScreenImg {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    overflow: hidden;
+}
+/*this determine the since of the image*/
+#fullScreenImg img {
+    max-width: 90%;
+    max-height: 90%;
+}
+/*This is the css arrow that allow a user to go back, left and right on the galary.*/
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 50px;
+    color: white;
+    cursor: pointer;
+    user-select: none;
+}
+
+/*Allow a user to see the previous image/ go to the previous image*/
+.left {
+    left: 20px;
+}
+/*Allow a user to see the next image/ go to the next image*/
+.right {
+    right: 20px;
+}
+/*Take a user to the gallary page*/
+.back-arrow {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 30px;
+    color: white;
+    cursor: pointer;
+    user-select: none;
+    text-decoration: none;
+}
+/*Change a color when you hover the arrow*/
+.back-arrow:hover {
+    color: #3529a8; 
+}
+
+/*Thi is the button that take the use to the top of the page when he rech the bottom*/
+.btn-p button{
+    background-color: blue;
+    margin: 10px;
+    
+}
+.btn-p button a{
+     width: 500px;
+     font-size: 20px;
+     text-decoration: none;
+     color: white;
+}
+/*Allows a button to change color wen you hover it*/
+.btn-p button a:hover{
+  color: blue;
+}
+button:hover{
+     background: grey;
+}
+
+
+
+/*This is the css of contactUs*/
+
+.container-i {
+      background-color: #235588;
+      text-align: center;
+      padding: 80px;
+    }
+    .welcome-p {
+      font-size: 22px;
+      color: #f1f0f0;
+      padding: 0 2rem;
+     
+    }
+
+/* form style that store in centers and allow to store text text */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 700px;
+  margin: 50px auto; /* centers the form */
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Labels */
+form label {
+  text-align: left;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #000;
+  font-style: italic;
+}
+
+/* Inputs that make it fit parent  */
+form input,
+form textarea {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  border: 2px solid #0c0c0c;
+  border-radius: 20px;
+  box-sizing: border-box;
+}
+
+form input:focus,
+form textarea:focus {
+  outline: none;
+  border-color: #1a1a2e;
+}
+
+/* Button style that will allow use to send message*/
+form button {
+  background-color: rgb(62, 18, 219);
+  color: white;
+  padding: 12px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin: 10px auto; 
+  width: 200px;
+  font-style: italic;
+  font-weight: 900;
+}
+/* this allow to change the color and background-color of a button */ 
+form button:hover {
+  background-color:  rgb(95, 93, 192);
+  color: #000;
+  font-weight: 900;
+}
+
+/* form Paragraph */
+form p {
+  color: black;
+  font-size: 15px;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 10px;
+}
+
+
+
+/* this is the css of respocive screen on tablet*/
+@media (max-width: 992px) {
+  form {
+    max-width: 90%;
+    margin: 20px auto;
+  }
+  form button {
+    width: 180px;
+    font-size: 1rem;
+  }
+}
+
+/* this is the css of respocive screen on Mobile */
+@media (max-width: 600px) {
+  form {
+    max-width: 95%;
+    padding: 15px;
+  }
+  form input,
+  form textarea {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+  form button {
+    width: 100%;
+    font-size: 1rem;
+  }
+}
+
+
+
+
+
+
+
+/* This is the footer css that store the copyright and last update of the page.*/
+.footer {
+  background-color:rgb(95, 93, 192);
+  color: #fff;
+  padding: 20px 0;
+  justify-content: space-between;
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  background-size: cover;
+}
+
+/* This is the Social Media icons style*/
+.social-icons ul {
+  margin-bottom: 10px;
+  display: flex;
+}
+
+.social-icons h3{
+    display: flex;
+    margin-left: 52px;
+}
+
+/*This style the color of icons and take you to social media when user click*/
+.social-icons a {
+  color: #fff;
+  font-size: 28px;
+  margin: 10px;
+  transition: color 0.3s ease;
+  ;
+}
+/* This change the color of a icons when the user hover the icons*/
+.social-icons a:hover {
+  color: #111111;
+}
+
+/*This style any text in the footer in same size and color .ect*/
+.footer-text {
+  font-size: 18px;
+  color: #ccc;
+  margin-top: 10px;
+  margin: 20px;
+  font-weight: 600;
+}
+
+/* This allow the footer to generate/ look good in every screen device a user can use*/
+
+@media (max-width: 768px) {
+  .footer{
+    display: block;
+    justify-content: space-between;
+    flex-direction: column;
+    text-align: center;
+    width: 100%;
+    flex-wrap: wrap;
+
+  }
+  /*This allows to change color when a user hover a link icons in footer*/
+  .footer a:hover{
+       color: rgb(7, 7, 7) ;
+  }
+  .social-icons a{
+    margin-left: 30px;
+     font-size: 30px;
+     
+  }
+  .social-icons h3{
+    text-align: center;
+    margin-left: 150px;
+  }
+  .footer-text {
+      font-size: 18px;
+  }
+ 
+}
